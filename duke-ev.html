@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Duke Electric Vehicles - Maria Jiao</title>
-    <link rel="stylesheet" href="styles.css">
     <style>
         * {
             margin: 0;
@@ -180,107 +179,6 @@
             font-weight: 500;
         }
 
-        .project-gallery {
-            width: 100%;
-            max-width: 1200px;
-            margin: 2rem 0;
-        }
-
-        .gallery-layout {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            grid-template-rows: repeat(3, 200px);
-            gap: 1rem;
-        }
-
-        .gallery-item {
-            position: relative;
-            overflow: hidden;
-            border-radius: 15px;
-            cursor: pointer;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            background: var(--bg-light);
-        }
-
-        .gallery-item:hover {
-            transform: scale(1.03);
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
-            z-index: 10;
-        }
-
-        .gallery-image {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-            transition: transform 0.4s ease;
-        }
-
-        .gallery-item:hover .gallery-image {
-            transform: scale(1.05);
-        }
-
-        .gallery-caption {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: linear-gradient(transparent, rgba(20, 0, 0, 0.72));
-            color: #fff;
-            padding: 1.5rem 1rem 0.75rem;
-            font-size: 0.78rem;
-            line-height: 1.4;
-            letter-spacing: 0.01em;
-        }
-
-        .gallery-item.main .gallery-caption {
-            font-size: 0.9rem;
-            padding: 2rem 1.25rem 1rem;
-        }
-
-        /* ev4 — main (largest): cols 1–3, rows 1–2 */
-        .gallery-item.main {
-            grid-column: 1 / 4;
-            grid-row: 1 / 3;
-        }
-
-        /* ev1 — top right */
-        .gallery-item.top-right {
-            grid-column: 4;
-            grid-row: 1;
-        }
-
-        /* ev2 — mid right */
-        .gallery-item.mid-right {
-            grid-column: 4;
-            grid-row: 2;
-        }
-
-        /* ev3 — bottom left */
-        .gallery-item.bottom-left {
-            grid-column: 1;
-            grid-row: 3;
-        }
-
-        /* ev7 — bottom col 2 */
-        .gallery-item.bottom-col2 {
-            grid-column: 2;
-            grid-row: 3;
-        }
-
-        /* ev5 — bottom col 3 */
-        .gallery-item.bottom-center {
-            grid-column: 3;
-            grid-row: 3;
-        }
-
-        /* ev6 — bottom right */
-        .gallery-item.bottom-right {
-            grid-column: 4;
-            grid-row: 3;
-        }
-
         .repo-link {
             display: inline-block;
             margin-top: 1.25rem;
@@ -313,39 +211,26 @@
                 gap: 1rem;
             }
 
-            .project-gallery {
-                margin: 1.5rem 0;
-            }
 
-            .gallery-layout {
-                grid-template-columns: 1fr;
-                grid-template-rows: repeat(7, 260px);
-                gap: 1rem;
-            }
-
-            .gallery-item {
-                grid-column: 1 !important;
-                grid-row: auto !important;
-            }
         }
     </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <header>
-        <nav>
-            <a href="index.html" class="logo">Maria Jiao</a>
-            <a href="index.html" class="back-link">← Back to Home</a>
-        </nav>
-    </header>
+<body class="legacy-detail">
+    <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
+<a class="wordmark" href="index.html">Maria Jiao<span class="wordmark-dot">.</span></a>
+<div class="site-links"><a href="index.html#experience">Experience</a><a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="hobbies.html">Hobbies</a><a href="index.html#contact">Contact</a><a class="nav-resume" href="Maria_Jiao_Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a></div>
+</nav></header>
 
-    <main class="project-detail">
+    <main class="project-detail" id="main">
         <div class="container">
             <div class="project-header">
                 <h1>Duke Electric Vehicles</h1>
                 <div class="project-meta">
                     <div class="meta-item">
                         <span class="meta-label">Role</span>
-                        <span class="meta-value">Embedded Software and Hardware Engineer</span>
+                        <span class="meta-value">Electrical Team President and Hardware Engineer</span>
                     </div>
                     <div class="meta-item">
                         <span class="meta-label">Duration</span>
@@ -359,48 +244,39 @@
                 <a href="https://github.com/Duke-EV/DEV-2025-26-Firmware" class="repo-link" target="_blank" rel="noopener noreferrer">↗ View Firmware on GitHub</a>
             </div>
 
-            <div class="project-gallery">
-                <div class="gallery-layout">
-                    <div class="gallery-item main">
-                        <img src="image/ev4.jpeg" alt="Shell Eco-marathon Americas 2026 team photo" class="gallery-image">
-                        <div class="gallery-caption">Shell Eco-marathon Americas 2026: passed technical inspection and even got to drive. Suited up in full fireproof gear and felt like an F1 driver the entire time.</div>
-                    </div>
-                    <div class="gallery-item top-right">
-                        <img src="image/ev1.jpeg" alt="2025-26 competition vehicle" class="gallery-image">
-                        <div class="gallery-caption">2025–26 competition vehicle</div>
-                    </div>
-                    <div class="gallery-item mid-right">
-                        <img src="image/ev2.jpeg" alt="First time in the driver's seat" class="gallery-image">
-                        <div class="gallery-caption">First time behind the wheel, 2024–25 season</div>
-                    </div>
-                    <div class="gallery-item bottom-left">
-                        <img src="image/ev3.jpeg" alt="Shell Eco-marathon Americas 2025 team photo" class="gallery-image">
-                        <div class="gallery-caption">Team at Shell Eco-marathon Americas 2025</div>
-                    </div>
-                    <div class="gallery-item bottom-col2">
-                        <img src="image/ev7.jpeg" alt="Helmet on at Shell Eco-marathon" class="gallery-image">
-                        <div class="gallery-caption">Feeling cool with my helmet on</div>
-                    </div>
-                    <div class="gallery-item bottom-center">
-                        <img src="image/ev5.jpeg" alt="Indianapolis Motor Speedway, Indy 500" class="gallery-image">
-                        <div class="gallery-caption">Indianapolis Motor Speedway at the Indy 500</div>
-                    </div>
-                    <div class="gallery-item bottom-right">
-                        <img src="image/ev6.png" alt="Custom communications PCB with CAN bus module" class="gallery-image">
-                        <div class="gallery-caption">Custom communications PCB with CAN bus module</div>
-                    </div>
+            <section class="dev-gallery dev-technical" aria-labelledby="technical-gallery">
+                <div class="dev-gallery-heading"><h2 id="technical-gallery">Technical work</h2><p>Electronic speed controller design and CAN bus communications hardware. Select an image to view it in full.</p></div>
+                <div class="dev-gallery-grid">
+                    <figure class="dev-gallery-card"><a href="image/esc3dtop.png" target="_blank" rel="noopener" aria-label="View top-side 3d rendering of the electronic speed controller pcb in full (opens in a new tab)"><img src="image/esc3dtop.png" alt="Top-side 3D rendering of the electronic speed controller PCB" loading="lazy"></a><figcaption>ESC · 3D top view</figcaption></figure>
+                    <figure class="dev-gallery-card"><a href="image/esc3dbottom.png" target="_blank" rel="noopener" aria-label="View bottom-side 3d rendering of the electronic speed controller pcb in full (opens in a new tab)"><img src="image/esc3dbottom.png" alt="Bottom-side 3D rendering of the electronic speed controller PCB" loading="lazy"></a><figcaption>ESC · 3D bottom view</figcaption></figure>
+                    <figure class="dev-gallery-card"><a href="image/esctop.png" target="_blank" rel="noopener" aria-label="View top-side pcb layout of the electronic speed controller in full (opens in a new tab)"><img src="image/esctop.png" alt="Top-side PCB layout of the electronic speed controller" loading="lazy"></a><figcaption>ESC · Top copper layout</figcaption></figure>
+                    <figure class="dev-gallery-card"><a href="image/escbottom.png" target="_blank" rel="noopener" aria-label="View bottom-side pcb layout of the electronic speed controller in full (opens in a new tab)"><img src="image/escbottom.png" alt="Bottom-side PCB layout of the electronic speed controller" loading="lazy"></a><figcaption>ESC · Bottom copper layout</figcaption></figure>
+                    <figure class="dev-gallery-card"><a href="image/ev6.png" target="_blank" rel="noopener" aria-label="View custom communications pcb with can bus module in full (opens in a new tab)"><img src="image/ev6.png" alt="Custom communications PCB with CAN bus module" loading="lazy"></a><figcaption>CAN bus communications board</figcaption></figure>
                 </div>
-            </div>
+            </section>
+
+            <section class="dev-gallery dev-competition" aria-labelledby="competition-gallery">
+                <div class="dev-gallery-heading"><h2 id="competition-gallery">At the competition</h2><p>The team, the vehicle, and a few favorite moments along the way.</p></div>
+                <div class="dev-gallery-grid">
+                    <figure class="dev-gallery-card"><a href="image/ev4.jpeg" target="_blank" rel="noopener" aria-label="View shell eco-marathon americas 2026 team photo in full (opens in a new tab)"><img src="image/ev4.jpeg" alt="Shell Eco-marathon Americas 2026 team photo" loading="lazy"></a><figcaption>Shell Eco-marathon Americas 2026: passed technical inspection and even got to drive. Suited up in full fireproof gear and felt like an F1 driver the entire time.</figcaption></figure>
+                    <figure class="dev-gallery-card"><a href="image/ev1.jpeg" target="_blank" rel="noopener" aria-label="View 2025–26 competition vehicle in full (opens in a new tab)"><img src="image/ev1.jpeg" alt="2025–26 competition vehicle" loading="lazy"></a><figcaption>2025–26 competition vehicle</figcaption></figure>
+                    <figure class="dev-gallery-card"><a href="image/ev2.jpeg" target="_blank" rel="noopener" aria-label="View first time in the driver’s seat in full (opens in a new tab)"><img src="image/ev2.jpeg" alt="First time in the driver’s seat" loading="lazy"></a><figcaption>First time behind the wheel, 2024–25 season</figcaption></figure>
+                    <figure class="dev-gallery-card"><a href="image/ev3.jpeg" target="_blank" rel="noopener" aria-label="View shell eco-marathon americas 2025 team photo in full (opens in a new tab)"><img src="image/ev3.jpeg" alt="Shell Eco-marathon Americas 2025 team photo" loading="lazy"></a><figcaption>Team at Shell Eco-marathon Americas 2025</figcaption></figure>
+                    <figure class="dev-gallery-card"><a href="image/ev7.jpeg" target="_blank" rel="noopener" aria-label="View helmet on at shell eco-marathon in full (opens in a new tab)"><img src="image/ev7.jpeg" alt="Helmet on at Shell Eco-marathon" loading="lazy"></a><figcaption>Feeling cool with my helmet on</figcaption></figure>
+                    <figure class="dev-gallery-card"><a href="image/ev5.jpeg" target="_blank" rel="noopener" aria-label="View indianapolis motor speedway, indy 500 in full (opens in a new tab)"><img src="image/ev5.jpeg" alt="Indianapolis Motor Speedway, Indy 500" loading="lazy"></a><figcaption>Indianapolis Motor Speedway at the Indy 500</figcaption></figure>
+                </div>
+            </section>
 
             <div class="project-content">
                 <div class="section">
                     <h2>Overview</h2>
-                    <p>Working as an Embedded Software and Hardware Engineer on Duke Electric Vehicles team, developing custom CAN bus firmware and PCB designs for the Shell Eco-marathon competition vehicle.</p>
+                    <p>As Electrical Team President and Hardware Engineer, I lead 40+ engineers developing an ultra-efficient electric vehicle for the 2027 Shell Eco-Marathon, coordinating subsystem architecture, design reviews, and vehicle-level electrical integration.</p>
                 </div>
 
                 <div class="section">
                     <h2>Key Responsibilities</h2>
                     <ul>
+                        <li>Design a 20+ A continuous-current ESC PCB in Altium, including MOSFET selection, gate-drive design, PWM frequency optimization, LTspice simulation, power filtering, and thermal analysis.</li>
                         <li>Develop custom CAN bus firmware in C++ to manage robust serial communication between distributed microcontrollers across the vehicle</li>
                         <li>Design PCBs for communication modules, interfacing with sensors and subsystems for real-time telemetry and data analytics</li>
                         <li>Research and select low-power, efficient components to reduce energy consumption in peripheral systems</li>

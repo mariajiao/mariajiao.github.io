@@ -342,16 +342,16 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <header>
-        <nav>
-            <a href="index.html" class="logo">Maria Jiao</a>
-            <a href="index.html" class="back-link">← Back to Home</a>
-        </nav>
-    </header>
+<body class="legacy-detail">
+    <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
+<a class="wordmark" href="index.html">Maria Jiao<span class="wordmark-dot">.</span></a>
+<div class="site-links"><a href="index.html#experience">Experience</a><a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="hobbies.html">Hobbies</a><a href="index.html#contact">Contact</a><a class="nav-resume" href="Maria_Jiao_Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a></div>
+</nav></header>
 
-    <main class="project-detail">
+    <main class="project-detail" id="main">
         <div class="container">
             <div class="project-header">
                 <h1>FPGA Pickleball Launcher</h1>
@@ -370,7 +370,7 @@
                         <span class="meta-value">Verilog, MIPS Assembly</span>
                     </div>
                 </div>
-                <a href="https://gitlab.oit.duke.edu/yj229/proc-toolchain/-/tree/ECE350Final?ref_type=heads" class="repo-link" target="_blank" rel="noopener noreferrer">↗ View on GitLab</a>
+                <a href="https://gitlab.oit.duke.edu/yj229/proc-toolchain/-/tree/ECE350Final/main/proc?ref_type=heads" class="repo-link" target="_blank" rel="noopener noreferrer">↗ View on GitLab</a>
             </div>
 
             <div class="project-media">
@@ -391,7 +391,7 @@
             <div class="project-content">
                 <div class="section">
                     <h2>Overview</h2>
-                    <p>Built a fully functional pickleball launcher controlled by a custom MIPS processor implemented entirely in hardware on a Nexys A7 FPGA. The system combines low-level digital design — a 5-stage pipelined processor written in Verilog — with embedded control firmware in MIPS assembly, driving real physical actuators for motor speed, rotation, and multiple firing modes.</p>
+                    <p>Built a pickleball launcher for practice drills, controlled by a custom MIPS processor implemented entirely in hardware on a Nexys A7 FPGA. The system combines low-level digital design — a 5-stage pipelined processor written in Verilog — with embedded control firmware in MIPS assembly, driving real physical actuators for motor speed, rotation, and multiple firing modes.</p>
                     <p>This project spanned the full hardware-software stack: from register-transfer-level processor design with hazard handling, all the way up to memory-mapped I/O and physical peripheral control.</p>
                 </div>
 
