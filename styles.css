@@ -110,3 +110,5 @@ a.image-link:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .viewer-close{position:absolute;top:8px;right:8px;z-index:1;display:grid;place-items:center;width:36px;height:36px;padding:0;border:1px solid #ffffff70;border-radius:50%;background:#141916d9;color:white;font:26px/1 sans-serif;cursor:pointer}
 .viewer-close:focus-visible{outline:2px solid white;outline-offset:3px}
 @media(max-width:700px){.launcher-gallery-grid{grid-template-columns:1fr;gap:18px}.launcher-gallery-grid a{height:250px}.portrait>a{width:120px}.portrait img{width:100%}}
+
+.project-video{display:block;width:100%;height:auto;max-height:650px;background:#111}
